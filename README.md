@@ -42,6 +42,7 @@
 ## Technical Information
 
 - [Tesla JSON API](https://tesla-api.timdorr.com) - The unoffocial Tesla API.
+- [Tesla Owner API](https://github.com/AdamBoulton/tesla-owner-api) - Unofficial OpenAPI 3.0.3 spec, 833-endpoint catalogue and zero-dependency Python CLI for the Tesla Owner API.
 - [Tesla Referral Stats](https://top.teslastats.no) - Top Tesla referrers from the Tesla referral program.
 - [Tesla Registration Stats](https://teslastats.no) - General Tesla registration stats.
 - [Tesla Vehicle Comparisons](https://docs.google.com/spreadsheets/d/1Rv464J1RsXNBNddy008IPsQfVrO4kHPh_L4HWKpG4bo/edit#gid=0) - A comprehensive over Tesla vehicles and effective cost.
