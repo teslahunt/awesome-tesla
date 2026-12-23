@@ -38,6 +38,7 @@
 - [Tesla Link](https://teslasend.link/) - Send web links to the Tesla browser from your phone.
 - [tescast](https://tescast.app/en) - Live TV, YouTube and your own IPTV list in the Tesla browser, also for passengers while driving. Paid, with a free trial.
 - [Tesdash](https://tesda.sh) - Self-hosted dashboard with your streaming apps and a URL launcher, all opening fullscreen in the car.
+- [Lyriso](https://lyriso.app/) - Free synced lyrics in the Tesla browser for Spotify, Apple Music and other compatible sources.
 
 ## Technical Information
 
