@@ -38,6 +38,7 @@
 - [Tesla Link](https://teslasend.link/) - Send web links to the Tesla browser from your phone.
 - [tescast](https://tescast.app/en) - Live TV, YouTube and your own IPTV list in the Tesla browser, also for passengers while driving. Paid, with a free trial.
 - [Tesdash](https://tesda.sh) - Self-hosted dashboard with your streaming apps and a URL launcher, all opening fullscreen in the car.
+- [ViewIn](https://viewin.net) - YouTube, live TV, your own IPTV list, Plex and Jellyfin, radio and podcasts in the Tesla browser; on the road, for passengers only. Radio, podcasts and an hour a day of live TV are free, the rest is paid.
 
 ## Technical Information
 
