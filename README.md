@@ -15,6 +15,7 @@
 - [Tesla Light Show](https://github.com/teslamotors/light-show) - Create and run your own light shows on Tesla vehicles.
 - [WattsonBot](https://wattsonbot.org/) - Real-time Tesla alerts in Telegram: charging, battery, TPMS and drive summaries.
 - [SentryAlert](https://sentryalert.app) - Push notifications on your phone when your Tesla reports a Sentry Mode event ([iOS](https://apps.apple.com/app/id6759935513) | [Android](https://play.google.com/store/apps/details?id=com.couzon.sentryalert)).
+- [Viametry](https://viametry.com/) - Automatic trip logbook, charging costs and running costs from your car's data, with PDF, CSV and Excel export.
 
 ## Charging
 
