@@ -15,6 +15,7 @@
 - [Tesla Light Show](https://github.com/teslamotors/light-show) - Create and run your own light shows on Tesla vehicles.
 - [WattsonBot](https://wattsonbot.org/) - Real-time Tesla alerts in Telegram: charging, battery, TPMS and drive summaries.
 - [SentryAlert](https://sentryalert.app) - Push notifications on your phone when your Tesla reports a Sentry Mode event ([iOS](https://apps.apple.com/app/id6759935513) | [Android](https://play.google.com/store/apps/details?id=com.couzon.sentryalert)).
+- [Frontpane](https://apps.apple.com/us/app/frontpane-dash-for-tesla/id6829804592) - Speed, gear, battery and range for Model 3 and Model Y on an iPhone, read from the car over Bluetooth.
 
 ## Charging
 
